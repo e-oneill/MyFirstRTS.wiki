@@ -1,0 +1,2 @@
+# Overview
+For this game, my goal is to implement a Total War style RTS camera, with keyboard and mouse navigation, the ability to zoom in down close to the action and smooth camera movement using interpolation. 
